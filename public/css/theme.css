@@ -35,8 +35,6 @@
 .main-nav ul { justify-content: center; }
 .main-nav a { font-family: var(--font-body); font-weight: 600; padding-block: 12px 14px; }
 .main-nav a[aria-current="page"]::after { bottom: 3px; height: 2px; }
-.ticker { background: var(--bg); }
-.ticker-label { border-radius: 0; }
 
 h1, h2, h3 { font-weight: 700; }
 .badge { background: none; padding: 0; color: var(--accent); font-size: 13px; border-radius: 0; }
