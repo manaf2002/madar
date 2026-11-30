@@ -1,0 +1,29 @@
+{
+  "name": "مدار",
+  "tagline": "صحيفة إلكترونية عربية مستقلة",
+  "description": "مدار صحيفة إلكترونية عربية تقدّم أخبار العالم والاقتصاد والتكنولوجيا والرياضة والصحة، مع شرح واضح لما وراء الخبر.",
+  "about": "نتابع أبرز ما يحدث في العالم العربي والعالم، من السياسة والاقتصاد إلى التكنولوجيا والصحة والرياضة، ونقدّمه بأسلوب صحفي رصين ومختصر.",
+  "audience": "متابعين للأخبار العامة في العالم العربي، من مختلف الأعمار والاهتمامات",
+  "lang": "ar",
+  "dir": "rtl",
+  "locale": "ar-u-nu-latn",
+  "timeZone": "Asia/Amman",
+  "url": "",
+  "theme": "editorial",
+  "mark": "orbit",
+  "colors": { "themeColor": "#ffffff", "markBg": "#b3121d", "markFg": "#ffffff" },
+  "fonts": "https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap",
+  "contactEmail": "editor@example.com",
+  "defaultAuthor": "فريق التحرير",
+  "perPage": 12,
+  "googleVerification": "",
+  "social": { "x": "", "facebook": "", "instagram": "", "telegram": "", "youtube": "" },
+  "categories": [
+    { "slug": "world", "name": "عالم", "description": "أبرز الأحداث السياسية والدولية في العالم العربي والعالم.", "colors": ["#1b1b1b", "#4a4a4a", "#f2f2f2"] },
+    { "slug": "economy", "name": "اقتصاد", "description": "الأسعار والأسواق والطاقة والقرارات الاقتصادية التي تمس حياتك اليومية.", "colors": ["#0e2a3b", "#2f6d8f", "#e3f1f8"] },
+    { "slug": "technology", "name": "تكنولوجيا", "description": "الذكاء الاصطناعي والهواتف والإنترنت والأمن الرقمي.", "colors": ["#1a1036", "#4f3bb0", "#e8e3ff"] },
+    { "slug": "sports", "name": "رياضة", "description": "أخبار كرة القدم والرياضات العالمية والعربية.", "colors": ["#0c2b17", "#2f8a4d", "#e1f5e8"] },
+    { "slug": "health", "name": "صحة", "description": "معلومات صحية موثوقة ونصائح للحياة اليومية.", "colors": ["#08302f", "#1f8c88", "#dcf7f6"] },
+    { "slug": "misc", "name": "منوعات", "description": "قصص ومعلومات ومواضيع خفيفة من حول العالم.", "colors": ["#3b1010", "#b3121d", "#ffe3e3"] }
+  ]
+}
