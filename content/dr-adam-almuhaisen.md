@@ -46,6 +46,14 @@ author: "فريق التحرير"
 
 إذا لاحظت بقعاً فاتحة على الجلد، أو حب شباب لا يتحسن، أو شامة تغيّر شكلها، فالأفضل مراجعة **دكتور جلدية** مختص. [دليل: متى تحتاج دكتور جلدية؟](/article/dermatologist-amman-when-to-visit)
 
+## أدلة علاجية
+
+- [كيف تختار أفضل طبيب جلدية في عمّان؟](/article/best-dermatologist-amman)
+- [علاج وردية الأنف](/article/rosacea-nose-treatment) · [ليزر وردية الأنف](/article/rosacea-nose-laser)
+- [إزالة الوشم بالليزر](/article/tattoo-removal-laser-amman) · [أسئلة شائعة عن إزالة التاتو](/article/tattoo-removal-faq)
+- [ليزر الفراكشنال](/article/fractional-laser)
+- [محفزات الكولاجين وإبر الكالسيوم](/article/collagen-stimulators-calcium)
+
 ---
 
 ## للحجز والتواصل مع الدكتور آدم المحيسن
