@@ -54,6 +54,25 @@ author: "فريق التحرير"
 - [ليزر الفراكشنال](/article/fractional-laser)
 - [محفزات الكولاجين وإبر الكالسيوم](/article/collagen-stimulators-calcium)
 
+
+## من عيادة الدكتور آدم المحيسن
+
+
+<figure class="photo"><img src="/media/dr-adam-almuhisen-clinic-desk.jpg" alt="الدكتور آدم المحيسن في عيادته" loading="lazy"><figcaption>الدكتور آدم المحيسن في عيادته</figcaption></figure>
+
+
+## تدريب إضافي وخبرة في البحر الميت
+
+- تدريب في **أورام الجلد** في جامعة بيتش في هنغاريا.
+- تدريب في **تجميل الجلد** في جامعة لويفيل الأمريكية.
+- يقود وحدة **«ثيرابي سنتر»** للعلاج بمناخ البحر الميت. [اقرأ قصته في موسوعة إنجازات الأردن](/article/dr-adam-almuhisen-dead-sea-therapy).
+
+## فيديوهات
+
+- [نتائج علاج البهاق](/article/vitiligo-results-dr-adam)
+- [حقن الدهون الذاتية لليدين والرقبة](/article/fat-injection-hands-neck)
+- [من المؤتمرات الدولية وتدريب الأطباء](/article/dr-adam-almuhisen-conferences-training)
+
 ---
 
 ## للحجز والتواصل مع الدكتور آدم المحيسن

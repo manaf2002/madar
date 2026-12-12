@@ -33,6 +33,12 @@ author: "فريق التحرير"
 
 *هذا المقال للتوعية ولا يغني عن استشارة الطبيب.*
 
+
+
+<figure class="video-embed"><video controls playsinline preload="none" poster="/media/dr-adam-vitiligo-results-poster.jpg"><source src="/media/dr-adam-vitiligo-results.mp4" type="video/mp4"></video><figcaption>الدكتور آدم المحيسن يعرض نتائج علاج حالة بهاق</figcaption></figure>
+
+[شاهد المزيد عن نتائج علاج البهاق](/article/vitiligo-results-dr-adam)
+
 ---
 
 ## للحجز والتواصل مع الدكتور آدم المحيسن

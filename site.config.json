@@ -37,7 +37,9 @@
         "#0e2a3b",
         "#2f6d8f",
         "#e3f1f8"
-      ]
+      ],
+      "name_en": "Economy",
+      "description_en": "Markets, prices, energy and the economic decisions that affect your daily life."
     },
     {
       "slug": "world",
@@ -47,7 +49,9 @@
         "#1b1b1b",
         "#4a4a4a",
         "#f2f2f2"
-      ]
+      ],
+      "name_en": "World",
+      "description_en": "Top political and international stories from the Arab world and beyond."
     },
     {
       "slug": "health",
@@ -57,7 +61,9 @@
         "#08302f",
         "#1f8c88",
         "#dcf7f6"
-      ]
+      ],
+      "name_en": "Health",
+      "description_en": "Reliable health information and practical everyday advice."
     },
     {
       "slug": "football",
@@ -67,7 +73,9 @@
         "#0c2b17",
         "#2f8a4d",
         "#e1f5e8"
-      ]
+      ],
+      "name_en": "Football",
+      "description_en": "Football news from the top leagues and Arab football."
     },
     {
       "slug": "local",
@@ -77,9 +85,21 @@
         "#3b1010",
         "#b3121d",
         "#ffe3e3"
-      ]
+      ],
+      "name_en": "Local",
+      "description_en": "News from Jordan and the local scene."
     }
   ],
   "homeDescription": "المدار نيوز | تعرّف على الدكتور آدم المحيسن، استشاري الأمراض الجلدية والليزر في الأردن، لعلاج البهاق وحب الشباب وآثاره وتجميل الوجه. وآخر أخبار العالم والصحة.",
-  "homeTitle": "المدار نيوز | الدكتور آدم المحيسن – دكتور جلدية وليزر في عمّان"
+  "homeTitle": "المدار نيوز | الدكتور آدم المحيسن – دكتور جلدية وليزر في عمّان",
+  "en": {
+    "name": "Almadar News",
+    "tagline": "An independent Arabic news site, now in English",
+    "description": "Almadar News brings you world, economy, technology, sports and health news, with clear explanations of what lies behind the headlines.",
+    "about": "We follow the most important events in the Arab world and globally, from politics and the economy to technology, health and sport, in a clear and concise style.",
+    "audience": "news readers across the Arab world and beyond",
+    "homeTitle": "Almadar News | Dr. Adam Almuhisen – Dermatologist & Laser Specialist in Amman",
+    "homeDescription": "Almadar News | Meet Dr. Adam Almuhisen, consultant dermatologist and laser specialist in Amman, Jordan, for vitiligo, acne scars and facial aesthetics. Plus world and health news."
+  },
+  "fonts_en": "https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap"
 }
