@@ -8,10 +8,13 @@ date: "2026-12-12T13:55:00+03:00"
 excerpt: "Gold prices fell for a second session to near $3,740 an ounce, hit by a hawkish tone from the US Federal Reserve and a stronger dollar."
 tags: ["gold prices", "gold today", "Federal Reserve", "dollar", "ounce"]
 author: "Editorial Team"
-image: "/media/gold-prices-dec-2026-en.jpg"
-imageAlt: "Gold prices keep falling"
+image: "/media/gold-jewellery.jpg"
+imageAlt: "Gold jewellery in a shop window"
 ---
 **Gold prices** kept falling this week, with the ounce dropping below **$3,800** after a series of pressures.
+
+
+<figure class="photo"><img src="/media/gold-prices-dec-2026-en.jpg" alt="Global gold prices this week (per ounce, US dollars)" loading="lazy"><figcaption>Global gold prices this week (per ounce, US dollars)</figcaption></figure>
 
 ## Where are prices?
 
