@@ -8,6 +8,8 @@ date: "2026-12-12T14:05:00+03:00"
 excerpt: "Nvidia stock fell 5.5% in a single session to close at $125.57, its lowest close since 20 November, after the company disclosed a grand jury subpoena."
 tags: ["Nvidia", "tech stocks", "Wall Street", "Jensen Huang", "artificial intelligence"]
 author: "Editorial Team"
+image: "/images/news/nvidia-hq.jpg"
+imageAlt: "Nvidia headquarters"
 ---
 **Nvidia** shares fell sharply again this week, wiping out the gains made after **Jensen Huang** returned as chief executive.
 

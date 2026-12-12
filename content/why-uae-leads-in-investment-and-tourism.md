@@ -8,6 +8,8 @@ date: "2026-12-12T14:35:00+03:00"
 excerpt: "Record foreign investment of $48.3 billion, and nearly 19.6 million international visitors to Dubai. We look at the reasons the UAE has become a global destination for money and tourism."
 tags: ["UAE", "foreign direct investment", "tourism", "Dubai", "Abu Dhabi"]
 author: "Editorial Team"
+image: "/media/uae-burj-khalifa-dubai.jpg"
+imageAlt: "Burj Khalifa in Dubai, UAE"
 ---
 Over the past two decades, the **United Arab Emirates** has become one of the world's leading destinations for capital and tourists, and the latest figures confirm it.
 
