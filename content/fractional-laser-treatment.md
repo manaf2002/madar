@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/media/dr-adam-almuhisen-clinic-desk.jpg"
 imagePos: "center 55%"
 imageAlt: "Fractional Laser: Treating Acne Scars, Wrinkles and Large Pores"
+quiet: true
 ---
 **Fractional laser** is a skin resurfacing technique that treats tiny microscopic columns of skin instead of the whole surface, leaving healthy skin in between that helps **faster recovery**.
 

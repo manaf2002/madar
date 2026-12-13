@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Dr. Adam Almuhisen, dermatologist"
+quiet: true
 ---
 **Dr. Adam Almuhisen**, consultant in dermatology and venereology, dermatologic surgery, laser and facial aesthetics, is one of the leading names in dermatology in Jordan, and recently featured on the cover of issue 64 of **Jordan Health Magazine**.
 

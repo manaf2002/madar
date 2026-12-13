@@ -8,6 +8,7 @@ date: "2026-12-11T17:00:00+03:00"
 excerpt: "Laser is one of the most effective treatments for rosacea redness and visible blood vessels on the nose and cheeks. How many sessions do you need, and what should you expect?"
 tags: ["rosacea laser", "nose rosacea laser", "nose redness", "blood vessels", "Dr. Adam Almuhisen"]
 author: "Editorial Team"
+quiet: true
 ---
 If **redness on the nose and cheeks** or **visible blood vessels** bother you most about rosacea, **laser** may be the best option, because creams treat bumps and inflammation more than fixed redness.
 

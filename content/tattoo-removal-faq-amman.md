@@ -8,6 +8,7 @@ date: "2026-12-11T16:30:00+03:00"
 excerpt: "Does tattoo removal hurt? Does it leave a mark? Will the tattoo disappear completely? Clear answers to the most common questions before laser tattoo removal."
 tags: ["tattoo removal", "laser tattoo removal", "tattoo removal questions", "Amman", "Dr. Adam Almuhisen"]
 author: "Editorial Team"
+quiet: true
 ---
 Before you start **tattoo removal**, it is natural to have many questions. Here are the most important ones:
 

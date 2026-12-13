@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/media/dr-adam-almuhisen-lecture.jpg"
 imagePos: "center 25%"
 imageAlt: "Dr. Adam Almuhisen training doctors"
+quiet: true
 ---
 **Dr. Adam Almuhisen**'s work is not limited to the clinic. He keeps up with the latest developments presented at **international dermatology conferences**, and passes his expertise on to colleagues by **training doctors** in the latest aesthetic techniques.
 

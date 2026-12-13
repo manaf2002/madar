@@ -9,6 +9,7 @@ image: "/images/news/dr-adam-almuhaisen.jpg"
 imagePos: "center 12%"
 author: "فريق التحرير"
 slug: "dr-adam-almuhaisen-jordan-health-cover"
+quiet: true
 ---
 تصدّر **الدكتور آدم المحيسن**، استشاري الأمراض الجلدية والتناسلية وجراحة الجلد والليزر وتجميل الوجه، غلاف **العدد الرابع والستين** من **مجلة صحة الأردن (Jordan Health)**، الصادر عن الفترة حزيران – آب 2026.
 

@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/media/dr-adam-almuhisen-clinic-desk.jpg"
 imagePos: "center 55%"
 imageAlt: "Dr. Adam Almuhisen at his clinic in Amman"
+quiet: true
 ---
 When people search for the **best dermatologist**, they are really looking for the doctor best suited to their condition. There is no single "best" for everyone, but there are clear criteria that can help you choose.
 

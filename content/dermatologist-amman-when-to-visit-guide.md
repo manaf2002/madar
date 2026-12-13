@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/media/dr-adam-almuhisen-office.jpg"
 imagePos: "center 30%"
 imageAlt: "Dr. Adam Almuhisen in his office"
+quiet: true
 ---
 Many people look for a **dermatologist** when a skin problem starts to affect their daily life. But when is a visit really necessary, and how do you choose the right doctor?
 

@@ -8,6 +8,7 @@ date: "2026-12-11T17:15:00+03:00"
 excerpt: "Rosacea of the nose and face is a chronic skin condition that causes redness, bumps and visible blood vessels. Learn about its causes, triggers and treatment options."
 tags: ["rosacea treatment", "nose rosacea", "facial redness", "dermatologist", "Dr. Adam Almuhisen"]
 author: "Editorial Team"
+quiet: true
 ---
 **Rosacea** is a chronic skin condition that causes **redness on the nose and cheeks**, sometimes with fine visible blood vessels and acne-like bumps. In some cases, especially in men, the skin of the nose can thicken and enlarge.
 

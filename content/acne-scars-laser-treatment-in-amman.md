@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Laser Treatment for Acne Scars in Amman: What to Expect"
+quiet: true
 ---
 Once **acne** settles, it can leave scars or pigmentation that last for years. The good news is that modern **laser** techniques can improve these marks noticeably.
 

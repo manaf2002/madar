@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/media/dr-adam-fat-injection-poster.jpg"
 imagePos: "center 25%"
 imageAlt: "Dr. Adam Almuhisen explains autologous fat injection"
+quiet: true
 ---
 With age, the **hands** and **neck** lose some of their fullness, so veins, tendons and lines become more visible. One natural solution is **autologous fat injection**, one of the services offered by [Dr. Adam Almuhisen](/en/article/dr-adam-almuhisen-dermatologist-amman) at his clinic.
 
