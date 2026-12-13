@@ -8,7 +8,6 @@ date: "2026-12-12T15:05:00+03:00"
 excerpt: "LaLiga leaders Barcelona visit bottom side Málaga tonight in round 16, with a long injury list that includes Lamine Yamal, Pedri and Frenkie de Jong."
 tags: ["Barcelona", "Málaga", "LaLiga", "Lamine Yamal", "Pedri", "Hansi Flick"]
 author: "Editorial Team"
-featured: true
 image: "/media/barcelona-malaga-matchday.jpg"
 imagePos: "center 40%"
 imageAlt: "Barcelona vs Málaga matchday graphic, LaLiga round 16"

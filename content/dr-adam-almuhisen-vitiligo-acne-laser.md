@@ -8,7 +8,6 @@ date: "2026-12-05T18:10:00+03:00"
 excerpt: "Consultant dermatologist Dr. Adam Almuhisen offers specialised treatment for vitiligo, acne and skin problems, alongside dermatologic surgery, laser and facial aesthetics."
 tags: ["Adam Almuhisen", "vitiligo", "acne", "dermatologist", "Jordan"]
 author: "Editorial Team"
-featured: true
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Dr. Adam Almuhisen, dermatologist"

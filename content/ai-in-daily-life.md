@@ -8,7 +8,6 @@ date: "2026-11-30T09:15:00+03:00"
 excerpt: "From unlocking your phone with your face to video suggestions and maps, artificial intelligence works in the background all day. A tour of its main uses and what you should know."
 tags: ["artificial intelligence", "technology", "smartphones"]
 author: "Editorial Team"
-featured: true
 ---
 For many people, **artificial intelligence** brings to mind science-fiction robots or modern chat tools. In fact, it has been with us for years in small daily details, often without us noticing.
 

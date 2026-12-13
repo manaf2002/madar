@@ -8,7 +8,6 @@ date: "2026-12-04T17:40:00+03:00"
 excerpt: "A Raphinha penalty and a superb Lamine Yamal strike led Barcelona to a 2-1 win over Atlético Madrid at Camp Nou, extending their lead at the top of LaLiga."
 tags: ["Barcelona", "Atlético Madrid", "Lamine Yamal", "Raphinha", "LaLiga"]
 author: "Editorial Team"
-featured: true
 image: "/images/news/barcelona-atletico-2-1.jpg"
 imagePos: "center 62%"
 imageAlt: "Barcelona players Lamine Yamal and Raphinha after beating Atlético Madrid"

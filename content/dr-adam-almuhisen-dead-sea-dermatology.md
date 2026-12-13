@@ -8,7 +8,6 @@ date: "2026-12-12T13:40:00+03:00"
 excerpt: "From the Royal Medical Services to the Dead Sea: how Dr. Adam Almuhisen uses sun, salt and air to treat skin diseases, and why therapy groups travel to him from Europe."
 tags: ["Dr. Adam Almuhisen", "Dead Sea", "Dead Sea climatotherapy", "psoriasis", "vitiligo", "dermatologist"]
 author: "Editorial Team"
-featured: true
 image: "/media/dr-adam-almuhisen-office.jpg"
 imagePos: "center 30%"
 imageAlt: "Dr. Adam Almuhisen in his office"

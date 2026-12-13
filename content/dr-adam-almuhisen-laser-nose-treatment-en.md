@@ -8,9 +8,9 @@ date: "2026-12-12T19:30:00+03:00"
 excerpt: "Using laser under local anaesthesia, Dr. Adam Almuhisen treated a marked skin overgrowth of the nose, and before-and-after photos show a clear improvement in its shape."
 tags: ["Dr. Adam Almuhisen", "laser nose treatment", "rhinophyma", "rosacea nose treatment", "local anaesthesia"]
 author: "Editorial Team"
-featured: true
 image: "/media/laser-nose-before-after-front.jpg"
 imageAlt: "Before and after laser nose treatment by Dr. Adam Almuhisen"
+featured: true
 ---
 As dermatology, aesthetics and laser medicine advance rapidly, [Dr. Adam Almuhisen](/en/article/dr-adam-almuhisen-dermatologist-amman), consultant in dermatology, venereology and laser, continues to offer advanced medical and aesthetic solutions for cases that demand high precision and skill in handling skin tissue.
 

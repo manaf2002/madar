@@ -4,7 +4,6 @@ excerpt: "استشاري الأمراض الجلدية والتناسلية ال
 tags: ["آدم المحيسن", "البهاق", "حب الشباب", "طبيب جلدية", "الأردن"]
 slug: "dr-adam-almuhaisen-vitiligo-acne"
 category: "health"
-featured: true
 author: "فريق التحرير"
 date: "2026-12-05T18:10:00+03:00"
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"

@@ -8,7 +8,6 @@ date: "2026-12-07T16:20:00+03:00"
 excerpt: "Meet Dr. Adam Almuhisen, consultant in dermatology, venereology, dermatologic surgery, laser and facial aesthetics in Amman, and the treatments he offers for vitiligo and acne."
 tags: ["Dr. Adam Almuhisen", "dermatologist in Amman", "dermatologist Jordan", "vitiligo", "acne", "laser"]
 author: "Editorial Team"
-featured: true
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Dr. Adam Almuhisen, dermatologist in Amman"
